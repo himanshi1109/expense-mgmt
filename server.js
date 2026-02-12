@@ -11,11 +11,11 @@ const app = express()
 connectDB()
 
 app.use(express.json())
-app.use(express.urlencoded())
+app.use(express.urlencoded({extended : true}))
 
 
 app.get("/", (req, res) => {
-    res.json("WELCOME TO EXPENSE MANAGEMENT!")
+    res.json("WELCOME TO EXPENSE MANAGEMENT BY HIMANSHI KHATRI!❤️")
 })
 
 app.use("/api/expenses" , require("./routes/transactionRoutes") )
